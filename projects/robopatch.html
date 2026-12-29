@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RoboPatch · Sahil Bhatt</title>
+    <meta name="description" content="RoboPatch uses reinforcement learning and live metrics to decide when to patch a distributed system." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;650&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><strong>Sahil Bhatt</strong><span>Software engineer</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/work.html">Experience</a>
+          <a href="/projects.html" aria-current="page">Projects</a>
+          <a href="/writing.html">Writing</a>
+          <a href="/about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap page">
+      <a class="back" href="/projects.html">All projects</a>
+      <p class="kicker">Jan 2025 – Mar 2025</p>
+      <h1 class="page-title">RoboPatch</h1>
+      <p class="page-intro">An AI-powered live patching framework that uses reinforcement learning to choose patching actions in a distributed environment.</p>
+
+      <div class="prose" style="margin-top: 1.2rem; max-width: 46rem;">
+        <p>The LinkedIn project describes an MCQ framework — memory usage, CPU load, and query latency — that recommends whether to apply, delay, or roll back a patch from real-time performance metrics. The stated aim is less downtime and a more stable system.</p>
+        <p>An RL agent trains on those system metrics and updates from feedback. Prometheus and Grafana track CPU, memory, and query latency. Docker containers simulate the distributed system used for patching tests.</p>
+        <p>The project write-up says the approach improved patching efficiency, system uptime, and resource use compared with fixed-schedule patching.</p>
+        <ul class="chips">
+          <li>Reinforcement learning</li>
+          <li>Prometheus</li>
+          <li>Grafana</li>
+          <li>Docker</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Sahil Bhatt · Software Engineer at Amazon Web Services</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/sahil-bhatt-1008sb/">LinkedIn</a>
+          <a href="https://github.com/Sahil9477">GitHub</a>
+          <a href="https://hashnode.com/@sahil1008">Hashnode</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
