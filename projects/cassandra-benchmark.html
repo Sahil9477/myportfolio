@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cassandra vector benchmark · Sahil Bhatt</title>
+    <meta name="description" content="A systems study of Apache Cassandra for high-dimensional vector inserts and queries." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;650&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><strong>Sahil Bhatt</strong><span>Software engineer</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/work.html">Experience</a>
+          <a href="/projects.html" aria-current="page">Projects</a>
+          <a href="/writing.html">Writing</a>
+          <a href="/about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap page">
+      <a class="back" href="/projects.html">All projects</a>
+      <p class="kicker">Apr 2025 – May 2025</p>
+      <h1 class="page-title">Benchmarking vector-style workloads on Cassandra</h1>
+      <p class="page-intro">A systems-level research project on whether Apache Cassandra can serve high-dimensional vector data that is usually stored in a specialized vector database.</p>
+
+      <div class="prose" style="margin-top: 1.2rem; max-width: 46rem;">
+        <p>The LinkedIn project says the study used standardized benchmark datasets from Hugging Face, with more than 10,000 vector records, and simulated AI/ML-style insert and query workloads on a multi-node setup.</p>
+        <p>The work configured a 3-node Cassandra cluster with Docker, used a Java benchmarking client, and integrated Grafana and Prometheus for live monitoring. It measured write throughput, read latency, and replication impact under varying consistency levels. The write-up cites more than 1 million insert and query operations, and names the Zilliz benchmark suite for the vector data.</p>
+        <p>The stated question was the trade-off of using a general-purpose NoSQL database for vector storage, as part of the design space for scalable AI infrastructure.</p>
+        <ul class="chips">
+          <li>Apache Cassandra</li>
+          <li>Java</li>
+          <li>Docker</li>
+          <li>Prometheus</li>
+          <li>Grafana</li>
+          <li>Hugging Face datasets</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Sahil Bhatt · Software Engineer at Amazon Web Services</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/sahil-bhatt-1008sb/">LinkedIn</a>
+          <a href="https://github.com/Sahil9477">GitHub</a>
+          <a href="https://hashnode.com/@sahil1008">Hashnode</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

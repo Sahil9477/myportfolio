@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CascadeIQ · Sahil Bhatt</title>
+    <meta name="description" content="CascadeIQ is a hackathon resilience lab that pairs model suggestions with a deterministic simulator." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;650&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><strong>Sahil Bhatt</strong><span>Software engineer</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/work.html">Experience</a>
+          <a href="/projects.html" aria-current="page">Projects</a>
+          <a href="/writing.html">Writing</a>
+          <a href="/about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap page">
+      <a class="back" href="/projects.html">All projects</a>
+      <p class="kicker">Akamai Seattle AI Hackathon · November 2026</p>
+      <h1 class="page-title">CascadeIQ</h1>
+      <p class="page-intro">Virtual resilience audit: AI interprets an incident, a deterministic simulation runs, AI proposes a mitigation, and a verified rerun checks it.</p>
+
+      <div class="split" style="margin-top: 1.4rem;">
+        <div class="prose">
+          <p>The repository describes a teaching lab for a retry storm on a checkout path. The flow is Build, Cost, Break, Fix, Learn. Lab 01 loads a Gateway to Orders to Payments demo. A judge can run the audit, ask for a mitigation, verify it, save the run, and open a shareable run page.</p>
+          <p>The design rule in the README is that the simulator owns truth. Models do not invent metrics. Mitigations are allowlisted to bounded exponential backoff with seeded jitter, or retry-cap reduction. Verification reruns the same seed. Fixture mode and live inference are both shown honestly through an <code>inference_used</code> flag.</p>
+          <p>Qwen is used for scenario JSON and an allowlisted mitigation. Gemma reads the before chart as a hint, and the metrics still decide. The cost panel reads published Linode compute types beside simulated outage loss and does not invent prices.</p>
+          <h2 style="margin-top: 1.6rem; font-size: 1.6rem;">What Sahil owned</h2>
+          <p>The team table in the README assigns Sahil the deterministic simulator, Qwen interpret and recommend, the FastAPI routes for interpret, audit, recommend, and verify, the contracts and fixtures, and Lab 01 plus the catalog and cost panel.</p>
+          <p>Danny owned the interactive dashboard, Postgres persistence for runs, <code>serve.py</code>, and the Linode deploy path. This page does not reassign that work.</p>
+        </div>
+        <aside class="panel side">
+          <p class="stat-label">Named in the repository</p>
+          <ul class="chips">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>Akamai Inference</li>
+            <li>Managed Postgres</li>
+            <li>Linode Types API</li>
+          </ul>
+          <p class="note">The README says there was no public Linode app URL until a Nanode was provisioned. The laptop demo is local.</p>
+        </aside>
+      </div>
+      <p class="source-note">Public source: <a href="https://github.com/Sahil9477/CascadeIQ">github.com/Sahil9477/CascadeIQ</a>.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Sahil Bhatt · Software Engineer at Amazon Web Services</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/sahil-bhatt-1008sb/">LinkedIn</a>
+          <a href="https://github.com/Sahil9477">GitHub</a>
+          <a href="https://hashnode.com/@sahil1008">Hashnode</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

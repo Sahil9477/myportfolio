@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HackHabit · Sahil Bhatt</title>
+    <meta name="description" content="HackHabit is an iPhone pet app that responds to Screen Time on the apps you choose." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,560&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;650&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/"><strong>Sahil Bhatt</strong><span>Software engineer</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/work.html">Experience</a>
+          <a href="/projects.html" aria-current="page">Projects</a>
+          <a href="/writing.html">Writing</a>
+          <a href="/about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap page">
+      <a class="back" href="/projects.html">All projects</a>
+      <p class="kicker">Sep 2026 – Oct 2026</p>
+      <h1 class="page-title">HackHabit</h1>
+      <p class="page-intro">LinkedIn: “Take care of your pet but the catch is that you must curb your screen time to do so.”</p>
+
+      <div class="split" style="margin-top: 1.4rem;">
+        <div class="prose">
+          <p>The public Shipaton Next Gen repository describes a cute digital pet that decays when you doomscroll and recovers on quiet days. Screen Time watches the apps you pick. Daily challenges can add 10 health. Furniture and shop friends cost in-game coins.</p>
+          <p>That public source is MIT-licensed, builds in Xcode, and includes a sandbox RevenueCat consumable. The repository states that it is not the App Store binary. The legal repository publishes the privacy policy.</p>
+          <h2 style="margin-top: 1.6rem; font-size: 1.6rem;">How health moves</h2>
+          <p>The public README publishes this formula. The quiet target defaults to 30 minutes and is personalised at sign-up.</p>
+          <code class="formula">penalty = min(screenTimeMinutes / quietTarget, 40)
+bonus   = screenTimeMinutes &lt; quietTarget ? 10 : 0
+health  = clamp(health - penalty + bonus + 10 * challengesCompletedToday, 0, 100)</code>
+          <p>Moods in that README: 80 to 100 thriving, 50 to under 80 content, 25 to under 50 tired, otherwise sick.</p>
+          <h2 style="margin-top: 1.6rem; font-size: 1.6rem;">Screen Time on a phone</h2>
+          <p>Family Controls names the apps. A DeviceActivity monitor fires at thresholds such as 30, 60, and 90 minutes and writes those thresholds into an App Group. Apple’s Screen Time sheet appears on a physical iPhone with a paid developer team. The simulator can run the pet, room, shop, and sandbox StoreKit.</p>
+          <p>The privacy policy describes HackHabit as an iPhone app from Sahil and Danny. It stores nickname, pet state, coins, room, and Screen Time picks on the device, and in iCloud Key-Value Store if iCloud is on. It states that there is no HackHabit account database, no ads, and no analytics SDK.</p>
+        </div>
+        <aside class="panel side">
+          <p class="stat-label">Named in the public source</p>
+          <ul class="chips">
+            <li>Swift</li>
+            <li>SwiftUI</li>
+            <li>FamilyControls</li>
+            <li>DeviceActivity</li>
+            <li>XcodeGen</li>
+            <li>RevenueCat sandbox</li>
+          </ul>
+        </aside>
+      </div>
+      <p class="source-note">Public source: <a href="https://github.com/Sahil9477/hackhabit-nextgen">hackhabit-nextgen</a>, <a href="https://github.com/Sahil9477/hackhabit-legal">hackhabit-legal</a>, and the <a href="https://sahil9477.github.io/hackhabit-legal/">privacy policy</a>.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Sahil Bhatt · Software Engineer at Amazon Web Services</p>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/sahil-bhatt-1008sb/">LinkedIn</a>
+          <a href="https://github.com/Sahil9477">GitHub</a>
+          <a href="https://hashnode.com/@sahil1008">Hashnode</a>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
