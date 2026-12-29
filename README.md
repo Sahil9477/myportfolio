@@ -31,4 +31,4 @@ npm run preview
 - `/writing.html` Hashnode posts and the IJRASET paper
 - `/about.html` education, certifications, and contact
 
-Contact links are LinkedIn, GitHub, and Hashnode. No email is published on the site.
+The site leads with the work, projects, and writing. A GitHub profile link appears only in the footer. No email is published on the site.
