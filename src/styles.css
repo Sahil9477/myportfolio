@@ -362,6 +362,10 @@ h1 {
   font-size: 1.15rem;
 }
 
+.page-title + .section {
+  margin-top: 1.3rem;
+}
+
 .timeline {
   display: grid;
   gap: 0.9rem;
